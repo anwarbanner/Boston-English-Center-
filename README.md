@@ -2,7 +2,7 @@
 
 An interactive, responsive lesson reader for the Boston English Center "Restaurant Complaints" lesson (A2 Advanced, Unit 4). Students move through 17 slides of videos, vocabulary, practice activities and a writing task in the browser.
 
-**Live demo:** _add the Vercel URL here_
+**Live demo:** https://restaurant-complaints-ten.vercel.app
 
 ## Features
 
